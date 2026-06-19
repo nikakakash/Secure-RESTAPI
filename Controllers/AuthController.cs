@@ -90,10 +90,6 @@ namespace DotnetAPI.Controllers
             string sqlForHashAndSalt = @"EXEC TutorialAppSchema.spLoginConfirmation_Get @Email = @EmailParam";
 
             DynamicParameters sqlParameters = new DynamicParameters();
-            // SqlParameter emailParam = new SqlParameter("@EmailParam", SqlDbType.VarChar);
-            // emailParam.Value = userForLogin.Email;
-            // sqlParameters.Add(emailParam);
-
             sqlParameters.Add("@EmailParam", userForLogin.Email, DbType.String);
 
             UserForLoginConfirmationDTO userForConfirmation =

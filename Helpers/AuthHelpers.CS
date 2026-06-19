@@ -100,21 +100,6 @@ namespace DotnetAPI.Helpers
             sqlParameters.Add("@PasswordHashParam", passwordHash, DbType.Binary);
             sqlParameters.Add("@PasswordSaltParam", passwordSalt, DbType.Binary);
 
-            // List<SqlParameter> sqlParameters = new List<SqlParameter>();
-
-            // SqlParameter emailParam = new SqlParameter("@EmailParam", SqlDbType.VarChar);
-            // emailParam.Value = userForSetPassword.Email;
-            // sqlParameters.Add(emailParam);
-
-
-            // SqlParameter passwordSaltParam = new SqlParameter("@PasswordSaltParam", SqlDbType.VarBinary);
-            // passwordSaltParam.Value = passwordSalt;
-            // sqlParameters.Add(passwordSaltParam);
-
-            // SqlParameter passwordHashParam = new SqlParameter("@PasswordHashParam", SqlDbType.VarBinary);
-            // passwordHashParam.Value = passwordHash;
-            // sqlParameters.Add(passwordHashParam);
-
             return _dapper.ExecuteSqlWithParameterx(sqlAddAuth, sqlParameters);
 
 
